@@ -71,6 +71,15 @@
   font-size: 15px;
 }
 
+/* The shipped state: a solid button, same as Isle's and Normerat's. */
+.badge.live {
+  border-color: transparent;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 500;
+}
+.badge.live:hover { text-decoration: none; opacity: 0.88; }
+
 /* ---------- the board demo ---------- */
 
 .demo { margin: 56px auto 0; max-width: 320px; }

@@ -79,9 +79,9 @@ enda som lämnar telefonen är det annonsnätverket behöver för att visa och m
 reklam. Hela beskrivningen finns i
 [integritetspolicyn](https://nilfors.studio/normerat/privacy.html).
 
-### När kommer den?
+### Var hittar jag den?
 
-Normerat är på väg till App Store. Något släppdatum finns inte att ge ännu.
+På App Store: https://apps.apple.com/app/id6803567250. Den är gratis.
 
 ---
 

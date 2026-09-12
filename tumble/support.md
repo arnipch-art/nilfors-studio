@@ -53,10 +53,10 @@ We collect nothing — there is no account and no server of ours. The one thing
 that leaves your device is whatever the ad network needs to serve and measure
 ads. Full detail: [Privacy Policy](https://nilfors.studio/tumble/privacy.html)
 
-### When is it out?
+### Where do I get it?
 
-Tumble is still in development for iPhone and Android. There is no release date
-yet.
+On the App Store, listed as *Tumble Blast*:
+https://apps.apple.com/app/id6799654654. An Android version is not out yet.
 
 ---
 

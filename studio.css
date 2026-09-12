@@ -376,9 +376,14 @@ header.is-stuck {
 .project-status.is-live   { color: #34c759; }
 .project-status.is-dev    { color: #ffb340; }
 .project-status.is-soon   { color: #5ac7ff; }
+/* Something that was live and currently isn't. Red, and the dot stops glowing
+   — a halo on a "down" state would read as an alert rather than an absence. */
+.project-status.is-down   { color: #ff5c5c; }
+.project-status.is-down::before { box-shadow: none; }
 :root[data-theme="light"] .project-status.is-live { color: #248a3d; }
 :root[data-theme="light"] .project-status.is-dev  { color: #a05a00; }
 :root[data-theme="light"] .project-status.is-soon { color: #0071e3; }
+:root[data-theme="light"] .project-status.is-down { color: #c62828; }
 
 /* ---------- contact ---------- */
 

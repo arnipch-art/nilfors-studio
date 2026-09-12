@@ -14,8 +14,8 @@
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0f1020">
-<link rel="stylesheet" href="../base.css?v=2">
-<link rel="stylesheet" href="tumble.css?v=2">
+<link rel="stylesheet" href="../base.css?v=3">
+<link rel="stylesheet" href="tumble.css?v=3">
 <script>
   // Runs before paint so the right theme is on the first frame, no flash.
   (function () {
@@ -64,7 +64,9 @@
   </section>
 
   <section class="store">
-    <span class="badge">In development</span>
+    <!-- No country code in the path on purpose: apps.apple.com/app/id… sends
+         each visitor to their own storefront. -->
+    <a class="badge live" href="https://apps.apple.com/app/id6799654654">Download on the App Store</a>
   </section>
 
   <section class="demo">
@@ -141,8 +143,8 @@
       plays the same whether you have four seconds or four minutes.
     </p>
     <p class="note">
-      Being built for iPhone and Android. Your progress stays on the device —
-      there is nothing to sign into and no account to make.
+      Out now for iPhone. Your progress stays on the device — there is nothing
+      to sign into and no account to make.
     </p>
     <!-- The studio's one address, shared by every project and every store
          listing. -->
@@ -162,6 +164,6 @@
 
 </div>
 
-<script src="../theme.js?v=2"></script>
+<script src="../theme.js?v=3"></script>
 </body>
 </html>
