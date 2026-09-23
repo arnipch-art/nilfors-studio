@@ -14,8 +14,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
-<link rel="stylesheet" href="base.css?v=3">
-<link rel="stylesheet" href="studio.css?v=3">
+<link rel="stylesheet" href="base.css?v=4">
+<link rel="stylesheet" href="studio.css?v=4">
 <script>
   // Runs before paint so the right theme is on the first frame, no flash.
   (function () {
@@ -65,7 +65,7 @@
   <section class="section panel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
     <div class="section-head">
       <h2>Projects</h2>
-      <span class="section-count">4</span>
+      <span class="section-count">6</span>
     </div>
 
     <div class="project-grid">
@@ -173,6 +173,63 @@
         </p>
       </a>
 
+      <!-- Blunderlog is hosted on GitHub Pages, so this card leaves the site
+           and takes the outbound arrow. Its tile is the site's own mark: the
+           dot-with-a-halo from its .brand::before, on its cream ground. -->
+      <a class="project" href="https://arnipch-art.github.io/blunderlog/" style="--tint: rgba(93, 187, 99, 0.18)">
+        <span class="project-tile">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" fill="#f4f3ef"/>
+            <circle cx="32" cy="32" r="16" fill="#2f8a3b" opacity="0.25"/>
+            <circle cx="32" cy="32" r="9" fill="#2f8a3b"/>
+          </svg>
+        </span>
+        <span class="project-name">
+          Blunderlog
+          <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </span>
+        <p class="project-desc">A Stockfish review of your chess.com games —
+           in the browser, nothing uploaded.</p>
+        <p class="project-meta">
+          <span>Web</span>
+          <span class="spacer"></span>
+          <span class="project-status is-live"><span class="label">Live</span></span>
+        </p>
+      </a>
+
+      <!-- A <div>, not an <a>: Bit Bang has nowhere public to send anyone yet.
+           .is-static drops the hover lift and the arrow so the card does not
+           promise a click it cannot honour. Swap it for an <a class="project">
+           the moment it has a page. -->
+      <div class="project is-static" style="--tint: rgba(255, 201, 77, 0.16)">
+        <span class="project-tile">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" fill="#0a0b14"/>
+            <!-- Chunky pixels flung out from a bright centre: the Big Bang the
+                 game opens on, drawn on the game's own 8px grid. -->
+            <rect x="28" y="28" width="8" height="8" fill="#ffc94d"/>
+            <rect x="20" y="20" width="8" height="8" fill="#ff7a6b"/>
+            <rect x="36" y="36" width="8" height="8" fill="#ff7a6b"/>
+            <rect x="36" y="20" width="8" height="8" fill="#7fe0a0"/>
+            <rect x="20" y="36" width="8" height="8" fill="#7fe0a0"/>
+            <rect x="12" y="28" width="6" height="8" fill="#4a4f6c"/>
+            <rect x="46" y="28" width="6" height="8" fill="#4a4f6c"/>
+            <rect x="28" y="12" width="8" height="6" fill="#4a4f6c"/>
+            <rect x="28" y="46" width="8" height="6" fill="#4a4f6c"/>
+          </svg>
+        </span>
+        <span class="project-name">Bit&nbsp;Bang</span>
+        <p class="project-desc">Craft your way from particles to a universe —
+           every recipe a real reaction.</p>
+        <p class="project-meta">
+          <span>Web</span>
+          <span class="spacer"></span>
+          <span class="project-status is-dev"><span class="label">In development</span></span>
+        </p>
+      </div>
+
       <!-- Next project: copy a whole <a class="project"> block. Give it its own
            tile art, --tint, name, one line, platform and status. The status pill
            takes .is-soon, .is-dev, .is-live or .is-down — that class is the only thing
@@ -211,12 +268,14 @@
     <a href="isle/">Isle</a>
     <a href="tumble/">Tumble</a>
     <a href="normerat/" hreflang="sv">Normerat</a>
+    <a href="https://arnipch-art.github.io/blunderlog/">Blunderlog</a>
+    <!-- Bit Bang is absent on purpose: it has no page to link to yet. -->
     <a href="https://filenova.co/en">Filenova</a>
   </footer>
 
 </div>
 
-<script src="theme.js?v=3"></script>
-<script src="studio.js?v=3"></script>
+<script src="theme.js?v=4"></script>
+<script src="studio.js?v=4"></script>
 </body>
 </html>

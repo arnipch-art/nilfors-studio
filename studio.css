@@ -251,22 +251,22 @@ header.is-stuck {
   transition: opacity 0.28s var(--ease);
 }
 
-.project:hover,
-.project:focus-visible {
+.project:not(.is-static):hover,
+.project:not(.is-static):focus-visible {
   text-decoration: none;
   background: var(--card-hi);
   border-color: var(--line-hi);
   transform: translateY(-3px);
   box-shadow: 0 14px 34px -18px rgba(0, 0, 0, 0.85);
 }
-.project:hover::before,
-.project:focus-visible::before { opacity: 0.5; }
-.project:active { transform: translateY(-1px); }
+.project:not(.is-static):hover::before,
+.project:not(.is-static):focus-visible::before { opacity: 0.5; }
+.project:not(.is-static):active { transform: translateY(-1px); }
 
 :root[data-theme="light"] .project {
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
-:root[data-theme="light"] .project:hover {
+:root[data-theme="light"] .project:not(.is-static):hover {
   box-shadow: 0 16px 32px -20px rgba(0, 0, 0, 0.45);
 }
 
@@ -288,7 +288,7 @@ header.is-stuck {
   box-shadow: inset 0 0 0 1px var(--line);
   transition: transform 0.28s var(--ease);
 }
-.project:hover .project-tile { transform: scale(1.05) rotate(-1.5deg); }
+.project:not(.is-static):hover .project-tile { transform: scale(1.05) rotate(-1.5deg); }
 .project-tile svg,
 .project-tile img { display: block; width: 100%; height: 100%; }
 
@@ -384,6 +384,12 @@ header.is-stuck {
 :root[data-theme="light"] .project-status.is-dev  { color: #a05a00; }
 :root[data-theme="light"] .project-status.is-soon { color: #0071e3; }
 :root[data-theme="light"] .project-status.is-down { color: #c62828; }
+
+/* A project with nowhere public to go yet. It is a <div>, not an <a>, so it
+   gets the card but none of the affordances: the hover rules above skip it,
+   and there is no arrow. A card that lifts under the cursor and then does
+   nothing is worse than one that plainly sits still. */
+.project.is-static { cursor: default; }
 
 /* ---------- contact ---------- */
 

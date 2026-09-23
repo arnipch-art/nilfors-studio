@@ -66,8 +66,8 @@ the markup that depends on them.** Pages serves HTML and assets with the same
 visitor can get the new HTML against a ten-minute-old stylesheet. That is not a
 slow refresh — it is a broken page, because the markup and the CSS are written
 against each other. One find-and-replace across every HTML file (currently at
-`v=3` — replace both numbers with the current and the next):
+`v=4` — replace both numbers with the current and the next):
 
 ```bash
-sed -i '' 's/?v=3/?v=4/g' index.html isle/*.html tumble/*.html normerat/*.html
+sed -i '' 's/?v=4/?v=5/g' index.html isle/*.html tumble/*.html normerat/*.html
 ```
