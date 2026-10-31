@@ -8,7 +8,7 @@ sida och inte en omdirigering till App Store.
 
 ## Hör av dig
 
-**support@nilfors.studio** — varje meddelande läses.
+**support2@nilfors.studio** — varje meddelande läses.
 
 ---
 

@@ -8,7 +8,7 @@ redirect to the store. Google Play asks for the same.
 
 ## Get in touch
 
-**support@nilfors.studio** — I read every message.
+**support2@nilfors.studio** — I read every message.
 
 ---
 
