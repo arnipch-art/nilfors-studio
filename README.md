@@ -16,6 +16,7 @@ isle/           the Isle project
   isle.css      Isle's own look; other projects get their own
 
 tumble/         same shape as isle/
+imposter/       same shape as isle/
 normerat/       same shape again, but written in Swedish (lang="sv") — the app
                 is about högskoleprovet, so its readers are Swedish. Its tile
                 and mark are the app's own icon as PNG rather than inline SVG:
@@ -25,11 +26,13 @@ normerat/       same shape again, but written in Swedish (lang="sv") — the app
 A project that is only a link off-site needs no folder at all — Filenova is a
 card on the index and nothing more.
 
-Every project uses **isleyourislandapp@outlook.com** — one address, no
-per-project variants. It is an Outlook mailbox rather than one on this domain,
-and it is named after Isle for historical reasons; it serves the whole studio
-all the same. The addresses on nilfors.studio that came before it are gone,
-so any store listing still pointing at one needs updating to match.
+Every project uses **isleyourislandapp@outlook.com** except Imposter, which
+uses **imposteryourownwordsapp@outlook.com** — its own mailbox, and the address
+filed with Apple for that app. Both are Outlook mailboxes rather than addresses
+on this domain; the studio one is named after Isle for historical reasons and
+serves everything else all the same. The addresses on nilfors.studio that came
+before them are gone, so any store listing still pointing at one needs updating
+to match.
 
 ## Adding a project
 
@@ -67,8 +70,8 @@ the markup that depends on them.** Pages serves HTML and assets with the same
 visitor can get the new HTML against a ten-minute-old stylesheet. That is not a
 slow refresh — it is a broken page, because the markup and the CSS are written
 against each other. One find-and-replace across every HTML file (currently at
-`v=6` — replace both numbers with the current and the next):
+`v=7` — replace both numbers with the current and the next):
 
 ```bash
-sed -i '' 's/?v=6/?v=7/g' index.html isle/*.html tumble/*.html normerat/*.html
+sed -i '' 's/?v=7/?v=8/g' index.html isle/*.html tumble/*.html imposter/*.html normerat/*.html
 ```

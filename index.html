@@ -14,8 +14,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
-<link rel="stylesheet" href="base.css?v=6">
-<link rel="stylesheet" href="studio.css?v=6">
+<link rel="stylesheet" href="base.css?v=7">
+<link rel="stylesheet" href="studio.css?v=7">
 <script>
   // Runs before paint so the right theme is on the first frame, no flash.
   (function () {
@@ -65,7 +65,7 @@
   <section class="section panel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
     <div class="section-head">
       <h2>Projects</h2>
-      <span class="section-count">6</span>
+      <span class="section-count">7</span>
     </div>
 
     <div class="project-grid">
@@ -118,6 +118,36 @@
           <span>iPhone</span>
           <span class="spacer"></span>
           <span class="project-status is-live"><span class="label">Live</span></span>
+        </p>
+      </a>
+
+      <!-- Not out yet, so this card points at Imposter's own page rather than
+           the App Store, and the pill is .is-soon. On release the only change
+           here is the status class and label. -->
+      <a class="project" href="imposter/" style="--tint: rgba(255, 89, 79, 0.18)">
+        <span class="project-tile">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" fill="#101014"/>
+            <circle cx="16" cy="28.3" r="5.75" fill="#ececf0"/>
+            <path d="M7.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+            <circle cx="48" cy="28.3" r="5.75" fill="#ececf0"/>
+            <path d="M39.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+            <circle cx="32" cy="23.9" r="7.5" fill="#ff594f"/>
+            <path d="M20.5 48.5V43.8a11.5 11.5 0 0 1 23 0v4.7Z" fill="#ff594f"/>
+          </svg>
+        </span>
+        <span class="project-name">
+          Imposter
+          <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5.5l6.5 6.5-6.5 6.5"/></svg>
+        </span>
+        <p class="project-desc">Everyone at the table gets the secret word —
+           except one of you.</p>
+        <p class="project-meta">
+          <span>iPhone</span>
+          <span class="spacer"></span>
+          <span class="project-status is-soon"><span class="label">Coming soon</span></span>
         </p>
       </a>
 
@@ -240,10 +270,10 @@
 
   <section class="section block panel" id="contact" role="tabpanel" aria-labelledby="tab-contact">
     <div class="section-head"><h2>Contact</h2></div>
-    <!-- One address for the whole studio, on every page and in every app's
-         store listing. It is an Outlook mailbox named after Isle, which is
-         where it started; a reply just says which app it is about rather than
-         each project owning an address. -->
+    <!-- The studio address, used by every project except Imposter, which has
+         its own mailbox filed with Apple. It is an Outlook mailbox named after
+         Isle, which is where it started; a reply just says which app it is
+         about rather than each project owning an address. -->
     <a class="contact-card" href="mailto:isleyourislandapp@outlook.com">
       <span class="contact-icon">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -266,6 +296,7 @@
     <span class="spacer"></span>
     <a href="isle/">Isle</a>
     <a href="tumble/">Tumble</a>
+    <a href="imposter/">Imposter</a>
     <a href="normerat/" hreflang="sv">Normerat</a>
     <a href="https://arnipch-art.github.io/blunderlog/">Blunderlog</a>
     <!-- Bit Bang is absent on purpose: it has no page to link to yet. -->
@@ -274,7 +305,7 @@
 
 </div>
 
-<script src="theme.js?v=6"></script>
-<script src="studio.js?v=6"></script>
+<script src="theme.js?v=7"></script>
+<script src="studio.js?v=7"></script>
 </body>
 </html>

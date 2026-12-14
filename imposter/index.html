@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imposter — One phone, one secret word</title>
+<meta name="description" content="A pass-the-phone party game. Everyone gets the secret word except the imposter. Every category free, and you can play your own words.">
+<meta property="og:title" content="Imposter — One phone, one secret word">
+<meta property="og:description" content="Everyone gets the secret word except the imposter. Pass the phone and find them out.">
+<meta property="og:image" content="https://nilfors.studio/imposter/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://nilfors.studio/imposter/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e0e11">
+<link rel="stylesheet" href="../base.css?v=7">
+<link rel="stylesheet" href="imposter.css?v=7">
+<script>
+  // Runs before paint so the right theme is on the first frame, no flash.
+  (function () {
+    var t;
+    try { t = localStorage.getItem('nilfors-theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="index.html">
+      <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="15" fill="#101014"/>
+        <circle cx="16" cy="28.3" r="5.75" fill="#ececf0"/>
+        <path d="M7.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+        <circle cx="48" cy="28.3" r="5.75" fill="#ececf0"/>
+        <path d="M39.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+        <circle cx="32" cy="23.9" r="7.5" fill="#ff594f"/>
+        <path d="M20.5 48.5V43.8a11.5 11.5 0 0 1 23 0v4.7Z" fill="#ff594f"/>
+      </svg>
+      Imposter
+    </a>
+    <span class="spacer"></span>
+    <a class="brand-up" href="../">Nilfors Studio</a>
+    <button class="toggle" type="button" aria-label="Switch to light mode">
+      <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <section class="hero">
+    <svg class="mark" width="88" height="88" viewBox="0 0 64 64" role="img" aria-label="Imposter">
+      <rect width="64" height="64" rx="15" fill="#101014"/>
+      <circle cx="16" cy="28.3" r="5.75" fill="#ececf0"/>
+      <path d="M7.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+      <circle cx="48" cy="28.3" r="5.75" fill="#ececf0"/>
+      <path d="M39.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+      <circle cx="32" cy="23.9" r="7.5" fill="#ff594f"/>
+      <path d="M20.5 48.5V43.8a11.5 11.5 0 0 1 23 0v4.7Z" fill="#ff594f"/>
+    </svg>
+
+    <h1>One of you is&nbsp;lying.</h1>
+    <p class="sub">Everyone at the table gets the secret word. Everyone except
+       one — and nobody knows who.</p>
+  </section>
+
+  <section class="store">
+    <!-- No link yet: the App Store page is not public. On release this becomes
+         <a class="badge live" href="https://apps.apple.com/app/id6839387834">. -->
+    <span class="badge">Coming soon on the App Store</span>
+  </section>
+
+  <section class="demo">
+    <!-- The whole game in one picture: the same round from both sides. These
+         cards keep the app's dark palette in either theme, because they are a
+         picture of the app and the app is dark. -->
+    <div class="cards">
+      <div class="card crew">
+        <span class="who">Everyone else</span>
+        <span class="word">Pineapple on pizza</span>
+      </div>
+      <div class="card imp">
+        <span class="who">The imposter</span>
+        <span class="word">?</span>
+        <span class="hintline">Hint · <strong>Debate</strong></span>
+      </div>
+    </div>
+    <p class="caption">Hold the card to read it. Let go and it hides again.</p>
+  </section>
+
+  <section class="rules">
+    <div class="rule">
+      <svg class="icon" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect x="10.5" y="3.5" width="13" height="27" rx="3.5" fill="none" stroke="#ff594f" stroke-width="2.6"/>
+        <path d="M14.5 25.5h5" fill="none" stroke="#ff594f" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <h2>One phone, no setup</h2>
+      <p>Type in who is playing and pass the phone round the table. Then take
+         turns saying one word about yours. Too obvious and the imposter
+         catches on; too vague and everyone thinks it's you.</p>
+    </div>
+
+    <div class="rule">
+      <svg class="icon" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <path d="M5.5 8.5h23M5.5 17h15M5.5 25.5h19" fill="none" stroke="#8c61ff" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="26.5" cy="17" r="3.4" fill="#8c61ff"/>
+      </svg>
+      <h2>Play your own words</h2>
+      <p>Build a mix out of your friends' inside jokes, your teachers, the
+         group chat's history. Give the imposter a hint if you want, blend it
+         with the built-in categories, and send the whole mix to someone as an
+         ordinary text message.</p>
+    </div>
+
+    <div class="rule">
+      <svg class="icon" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="11" cy="11" r="5" fill="#f5458c"/>
+        <circle cx="23.5" cy="11" r="5" fill="#f5458c" opacity="0.4"/>
+        <circle cx="11" cy="23.5" r="5" fill="#f5458c" opacity="0.4"/>
+        <circle cx="23.5" cy="23.5" r="5" fill="none" stroke="#f5458c" stroke-width="2.4" stroke-dasharray="3 3.4"/>
+      </svg>
+      <h2>Make it harder</h2>
+      <p>One imposter or several — or keep the number secret, in which case
+         there might be none at all. Turn on chaos rounds, where now and then
+         everyone gets a different word, and put a timer on the discussion.</p>
+    </div>
+  </section>
+
+  <section class="notes">
+    <p class="note">
+      <strong>Every category is free.</strong> No packs to unlock and no
+      subscription: 28 categories and close to 1,200 words, from famous people
+      and brainrot to football, films and the plain classics. An occasional
+      short ad between rounds pays for that — never during one, and never more
+      than one in ten minutes.
+    </p>
+    <p class="note">
+      Coming soon for iPhone, in English and Swedish. Three players or more,
+      no accounts, no sign-up, and the game itself works offline.
+    </p>
+    <!-- Imposter has its own mailbox, unlike the other projects: it is the
+         address filed with Apple for this app. -->
+    <p class="note">
+      Bugs, ideas, or anything else —
+      <a href="mailto:imposteryourownwordsapp@outlook.com">imposteryourownwordsapp@outlook.com</a>.
+      Every message gets read.
+    </p>
+  </section>
+
+  <footer>
+    <a href="../">Nilfors Studio</a>
+    <span class="spacer"></span>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </footer>
+
+</div>
+
+<script src="../theme.js?v=7"></script>
+</body>
+</html>

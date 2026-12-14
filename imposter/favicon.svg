@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Imposter's mark: three figures with the middle one red, redrawn from the
+       app's own icon (measured off icon-1024.png) rather than exported, so it
+       stays sharp at 16px and carries no bitmap. -->
+  <rect width="64" height="64" rx="14" fill="#101014"/>
+  <circle cx="16" cy="28.3" r="5.75" fill="#ececf0"/>
+  <path d="M7.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+  <circle cx="48" cy="28.3" r="5.75" fill="#ececf0"/>
+  <path d="M39.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+  <circle cx="32" cy="23.9" r="7.5" fill="#ff594f"/>
+  <path d="M20.5 48.5V43.8a11.5 11.5 0 0 1 23 0v4.7Z" fill="#ff594f"/>
+</svg>

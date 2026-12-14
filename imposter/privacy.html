@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Imposter</title>
+<meta name="description" content="Imposter runs on your phone with no account and no server of ours. Players, words and settings stay on the device; the one exception is advertising through Google AdMob.">
+<link rel="canonical" href="https://nilfors.studio/imposter/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e0e11">
+<link rel="stylesheet" href="../base.css?v=7">
+<link rel="stylesheet" href="imposter.css?v=7">
+<script>
+  // Runs before paint so the right theme is on the first frame, no flash.
+  (function () {
+    var t;
+    try { t = localStorage.getItem('nilfors-theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="index.html">
+      <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="15" fill="#101014"/>
+        <circle cx="16" cy="28.3" r="5.75" fill="#ececf0"/>
+        <path d="M7.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+        <circle cx="48" cy="28.3" r="5.75" fill="#ececf0"/>
+        <path d="M39.1 48.5V43.9a8.9 8.9 0 0 1 17.8 0v4.6Z" fill="#ececf0"/>
+        <circle cx="32" cy="23.9" r="7.5" fill="#ff594f"/>
+        <path d="M20.5 48.5V43.8a11.5 11.5 0 0 1 23 0v4.7Z" fill="#ff594f"/>
+      </svg>
+      Imposter
+    </a>
+    <span class="spacer"></span>
+    <a class="brand-up" href="../">Nilfors Studio</a>
+    <button class="toggle" type="button" aria-label="Switch to light mode">
+      <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <main class="page">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Imposter · Nilfors Studio — last updated 14 December 2026</p>
+
+    <h2>The short version</h2>
+    <p>Imposter runs on your phone. There is no account, no sign-up, and no
+       server of ours: the players you add, the words you write and your
+       settings are kept in a single file on the device and are never
+       uploaded.</p>
+    <p>The one thing that reaches the internet is advertising, described
+       below.</p>
+
+    <h2>What stays on your device</h2>
+    <ul>
+      <li>The players you have added</li>
+      <li>Any mixes you have made, and the words and hints in them</li>
+      <li>The cards written during a "write your own" game</li>
+      <li>Your settings: categories, imposter count, hints, chaos rounds,
+          timer, language</li>
+    </ul>
+    <p>All of it is stored locally by the app. Deleting Imposter deletes all of
+       it permanently, and we cannot recover it, because we never had it.</p>
+
+    <h2>Sharing a mix</h2>
+    <p>A mix is shared as plain text, through whichever app you choose to send
+       it with — messages, mail, anything. Imposter neither hosts it nor sees
+       it; the text goes from your phone to theirs and is read back in by
+       pasting it. Nothing is uploaded to us at any point.</p>
+
+    <h2>Advertising</h2>
+    <p>Imposter shows an occasional full-screen ad between rounds, through
+       <strong>Google AdMob</strong>. It never appears during a round, and the
+       app allows at most one ad after at least six completed rounds and ten
+       minutes.</p>
+    <p>Google is an independent company. To deliver and measure those ads, its
+       SDK may collect device and usage information, including device
+       identifiers, coarse location, advertising and interaction data, and
+       diagnostics. This is the only part of Imposter that uses the network, and
+       the only data that leaves your device. Google's handling of it is
+       governed by Google's own policies, not ours:
+       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>
+       and
+       <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+    <p><strong>No tracking prompt, and no advertising identifier.</strong>
+       Imposter never shows Apple's App Tracking Transparency prompt, so iOS
+       gives Google no advertising identifier (IDFA) for this app. Nothing you
+       do here can be linked to you in other companies' apps or websites.</p>
+    <p><strong>Your choice, in the EU and EEA.</strong> Where the rules require
+       it, a Google consent form appears before the app requests its first ad
+       and asks what you allow. You can change that answer at any time from
+       <strong>Ad privacy settings</strong> on the home screen. If you decline
+       personalisation, the ads you are shown are non-personalised.</p>
+    <p>Ad content is limited to Google's <strong>Teen</strong> rating, and ads
+       are muted — the phone is usually lying on a table at full volume
+       mid-game.</p>
+
+    <h2>What Imposter does not do</h2>
+    <ul>
+      <li>No accounts and no sign-in</li>
+      <li>No analytics or crash reporting of our own</li>
+      <li>No collection of your name, email, contacts, location or photos</li>
+      <li>Nothing about how you play is sent to us — we have no server to send
+          it to</li>
+      <li>Custom words are never uploaded, reviewed or used for anything
+          else</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Imposter is rated 13+ and is not directed at children under 13. We do not
+       knowingly collect information from them. Since the app itself collects no
+       personal information from anyone, there is nothing for us to delete on
+       request.</p>
+
+    <h2>Your rights</h2>
+    <p>Because Imposter holds no personal data on any server, there is nothing
+       to request, export, correct or erase from us. Everything the app stores
+       is on your device and under your control. For the data the ad network
+       collects, Google's policies above set out the choices available to you,
+       in addition to the consent form described under Advertising.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date at the top changes with it, and material
+       changes will be noted in the release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:imposteryourownwordsapp@outlook.com">imposteryourownwordsapp@outlook.com</a></p>
+  </main>
+
+  <footer>
+    <a href="../">Nilfors Studio</a>
+    <span class="spacer"></span>
+    <a href="index.html">Imposter</a>
+    <a href="support.html">Support</a>
+  </footer>
+
+</div>
+
+<script src="../theme.js?v=7"></script>
+</body>
+</html>
