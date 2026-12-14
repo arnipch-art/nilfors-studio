@@ -25,10 +25,11 @@ normerat/       same shape again, but written in Swedish (lang="sv") — the app
 A project that is only a link off-site needs no folder at all — Filenova is a
 card on the index and nothing more.
 
-Every project uses **support2@nilfors.studio** — one address, no per-project
-variants. Isle used to keep its own `isle.support@`; that exception is gone, so
-the address filed in App Store Connect for a shipped app has to be updated to
-match. The mailbox host charges per user, so don't add a per-project scheme.
+Every project uses **isleyourislandapp@outlook.com** — one address, no
+per-project variants. It is an Outlook mailbox rather than one on this domain,
+and it is named after Isle for historical reasons; it serves the whole studio
+all the same. The addresses on nilfors.studio that came before it are gone,
+so any store listing still pointing at one needs updating to match.
 
 ## Adding a project
 
@@ -66,8 +67,8 @@ the markup that depends on them.** Pages serves HTML and assets with the same
 visitor can get the new HTML against a ten-minute-old stylesheet. That is not a
 slow refresh — it is a broken page, because the markup and the CSS are written
 against each other. One find-and-replace across every HTML file (currently at
-`v=5` — replace both numbers with the current and the next):
+`v=6` — replace both numbers with the current and the next):
 
 ```bash
-sed -i '' 's/?v=5/?v=6/g' index.html isle/*.html tumble/*.html normerat/*.html
+sed -i '' 's/?v=6/?v=7/g' index.html isle/*.html tumble/*.html normerat/*.html
 ```

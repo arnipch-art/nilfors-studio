@@ -91,6 +91,6 @@ i appens versionsinformation.
 
 ## Kontakt
 
-Frågor om policyn: **support2@nilfors.studio**
+Frågor om policyn: **isleyourislandapp@outlook.com**
 
 Nilfors Studio

@@ -8,7 +8,7 @@ the App Store.
 
 ## Get in touch
 
-**support2@nilfors.studio** — I read every message.
+**isleyourislandapp@outlook.com** — I read every message.
 
 ---
 

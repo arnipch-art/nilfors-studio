@@ -8,7 +8,7 @@ sida och inte en omdirigering till App Store.
 
 ## Hör av dig
 
-**support2@nilfors.studio** — varje meddelande läses.
+**isleyourislandapp@outlook.com** — varje meddelande läses.
 
 ---
 
