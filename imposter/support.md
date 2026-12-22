@@ -1,12 +1,5 @@
 # Imposter — Support
 
-Host at `https://nilfors.studio/imposter/support.html`. That exact URL is
-hard-coded in the app (`Imposter/Model/AppLinks.swift`) and filed with App Store
-Connect, so it must not move. Reviewers do open it, so it has to be a real page
-rather than a redirect to the store.
-
----
-
 Email **imposteryourownwordsapp@outlook.com** — every message gets read.
 
 ---

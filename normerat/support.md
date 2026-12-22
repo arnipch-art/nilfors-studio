@@ -1,11 +1,5 @@
 # Normerat — Support
 
-Ligger på `https://nilfors.studio/normerat/support.html`. App Store Connect
-kräver en support-URL, och granskarna öppnar den, så det måste vara en riktig
-sida och inte en omdirigering till App Store.
-
----
-
 ## Hör av dig
 
 **isleyourislandapp@outlook.com** — varje meddelande läses.

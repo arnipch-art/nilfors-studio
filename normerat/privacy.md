@@ -3,12 +3,6 @@
 **Normerat** · Nilfors Studio
 Senast uppdaterad: 26 augusti 2026
 
-Ligger på `https://nilfors.studio/normerat/privacy.html`. App Store Connect
-kräver en URL till en integritetspolicy, och den är obligatorisk för appar som
-visar reklam.
-
----
-
 ## Kort version
 
 Normerat samlar inte in, lagrar eller skickar något om dig. Appen räknar på din

@@ -3,16 +3,6 @@
 **Blabback** · Nilfors Studio
 Last updated: 22 December 2026
 
-Host at `https://nilfors.studio/blabback/privacy.html`. That exact URL goes to
-App Store Connect and is linked from the app, so it must not move.
-
-Version 1.0 ships with no ads and no in-app purchase, so the Advertising and
-"Buying No ads" sections are out. `git log -p blabback/privacy.md` still has
-them in full; they go back in the moment a real AdMob unit lands in the app's
-project.yml.
-
----
-
 ## The short version
 
 Blabback runs on your phone. There is no account, no sign-up, and no server of

@@ -3,13 +3,6 @@
 **Imposter** · Nilfors Studio
 Last updated: 14 December 2026
 
-Host at `https://nilfors.studio/imposter/privacy.html`. That exact URL is
-hard-coded in the app (`Imposter/Model/AppLinks.swift`) and filed with App Store
-Connect, so it must not move. It is also the URL the AdMob consent message
-points at.
-
----
-
 ## The short version
 
 Imposter runs on your phone. There is no account, no sign-up, and no server of

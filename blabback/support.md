@@ -1,11 +1,5 @@
 # Blabback — Support
 
-Host at `https://nilfors.studio/blabback/support.html`. That exact URL goes to
-App Store Connect as the Support URL, and reviewers do open it, so it has to be
-a real page rather than a redirect to the store.
-
----
-
 Email **blabback@outlook.com** — every message gets read.
 
 ---

@@ -36,6 +36,27 @@ after Isle for historical reasons and serves the rest all the same. The
 addresses on nilfors.studio that came before them are gone, so any store
 listing still pointing at one needs updating to match.
 
+## Fixed URLs
+
+Isle, Tumble, Imposter, Normerat and Blabback each give App Store Connect a
+privacy URL and a support URL, and Imposter and Blabback hard-code theirs in
+the app as well (`Model/AppLinks.swift` in both). Renaming or moving any of
+these breaks a live store listing:
+
+```
+<project>/privacy.html
+<project>/support.html
+```
+
+Blabback's pages describe version 1.0, which ships with no ads and no in-app
+purchase. The advertising and purchase sections were removed in `eb87eef`;
+restore them from its parent when a real AdMob unit reaches the app.
+
+Everything in this repository is served at nilfors.studio, this file and the
+`.md` sources included — `nilfors.studio/README.md` resolves. Nothing here is
+private, so keep working notes out of it rather than relying on a file being
+unlinked.
+
 ## Adding a project
 
 Copy the `<a class="project">` block in `index.html` and give it:

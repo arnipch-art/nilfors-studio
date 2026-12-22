@@ -1,11 +1,5 @@
 # Tumble — Support
 
-Host at `https://nilfors.studio/tumble/support.html`. App Store Connect requires a
-Support URL and reviewers do open it, so it must be a real page rather than a
-redirect to the store. Google Play asks for the same.
-
----
-
 ## Get in touch
 
 **isleyourislandapp@outlook.com** — I read every message.

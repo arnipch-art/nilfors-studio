@@ -3,11 +3,6 @@
 **Tumble** · Nilfors Studio
 Last updated: 17 August 2026
 
-Host at `https://nilfors.studio/tumble/privacy.html`. Both App Store Connect and
-Google Play require a privacy policy URL.
-
----
-
 ## The short version
 
 Tumble does not collect, store, or transmit anything about you. The game runs on
