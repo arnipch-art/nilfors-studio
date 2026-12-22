@@ -61,9 +61,9 @@
 
 .store { text-align: center; padding: 28px 0 8px; }
 
-/* Unreleased, so this is a plain pill and not a link: there is no App Store
-   page to send anyone to yet. On launch, swap it for
-   <a class="badge live" href="https://apps.apple.com/app/id6839387834">. */
+/* The unreleased state: a plain pill, not a link. Imposter shipped on
+   2026-12-17, so the page now uses .badge.live below; this stays for the
+   next thing that is not out yet. */
 .badge {
   display: inline-block;
   padding: 13px 26px;

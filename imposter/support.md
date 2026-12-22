@@ -92,7 +92,7 @@ words and settings never leave the phone. The one thing that does leave is
 whatever the ad network needs to serve and measure ads. Full detail:
 [Privacy Policy](privacy.html)
 
-### When is it out?
+### Where do I get it?
 
-Soon, on the App Store, for iPhone. It will be listed as *Imposter: Your Own
-Words*.
+On the App Store, for iPhone, listed as *Imposter: Your Own Words*:
+<https://apps.apple.com/app/id6839387834>

@@ -14,8 +14,8 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
-<link rel="stylesheet" href="base.css?v=7">
-<link rel="stylesheet" href="studio.css?v=7">
+<link rel="stylesheet" href="base.css?v=8">
+<link rel="stylesheet" href="studio.css?v=8">
 <script>
   // Runs before paint so the right theme is on the first frame, no flash.
   (function () {
@@ -65,7 +65,7 @@
   <section class="section panel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
     <div class="section-head">
       <h2>Projects</h2>
-      <span class="section-count">7</span>
+      <span class="section-count">8</span>
     </div>
 
     <div class="project-grid">
@@ -121,9 +121,6 @@
         </p>
       </a>
 
-      <!-- Not out yet, so this card points at Imposter's own page rather than
-           the App Store, and the pill is .is-soon. On release the only change
-           here is the status class and label. -->
       <a class="project" href="imposter/" style="--tint: rgba(255, 89, 79, 0.18)">
         <span class="project-tile">
           <svg viewBox="0 0 64 64" aria-hidden="true">
@@ -144,6 +141,44 @@
         </span>
         <p class="project-desc">Everyone at the table gets the secret word —
            except one of you.</p>
+        <p class="project-meta">
+          <span>iPhone</span>
+          <span class="spacer"></span>
+          <span class="project-status is-live"><span class="label">Live</span></span>
+        </p>
+      </a>
+
+      <!-- Not out yet, so this card points at Blabback's own page rather than
+           the App Store, and the pill is .is-soon. Its tile is the app icon
+           redrawn: one waveform mirrored about the middle, light on the left
+           and inverted on the right. -->
+      <a class="project" href="blabback/" style="--tint: rgba(47, 107, 255, 0.18)">
+        <span class="project-tile">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="32" height="64" fill="#e6eeff"/>
+            <rect x="32" width="32" height="64" fill="#0a1f5c"/>
+            <g fill="#2f6bff">
+              <rect x="7.31" y="26.50" width="3.88" height="10.94" rx="1.94"/>
+              <rect x="13.81" y="19.25" width="3.88" height="25.32" rx="1.94"/>
+              <rect x="20.31" y="11.56" width="3.88" height="40.69" rx="1.94"/>
+              <rect x="26.81" y="22.00" width="3.88" height="19.82" rx="1.94"/>
+            </g>
+            <g fill="#fff">
+              <rect x="33.38" y="22.13" width="3.88" height="19.69" rx="1.94"/>
+              <rect x="39.88" y="11.69" width="3.88" height="40.56" rx="1.94"/>
+              <rect x="46.38" y="19.38" width="3.88" height="25.19" rx="1.94"/>
+              <rect x="52.88" y="26.56" width="3.88" height="10.88" rx="1.94"/>
+            </g>
+          </svg>
+        </span>
+        <span class="project-name">
+          Blabback
+          <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5.5l6.5 6.5-6.5 6.5"/></svg>
+        </span>
+        <p class="project-desc">Copy a line played backwards, then hear your
+           copy turned around.</p>
         <p class="project-meta">
           <span>iPhone</span>
           <span class="spacer"></span>
@@ -297,6 +332,7 @@
     <a href="isle/">Isle</a>
     <a href="tumble/">Tumble</a>
     <a href="imposter/">Imposter</a>
+    <a href="blabback/">Blabback</a>
     <a href="normerat/" hreflang="sv">Normerat</a>
     <a href="https://arnipch-art.github.io/blunderlog/">Blunderlog</a>
     <!-- Bit Bang is absent on purpose: it has no page to link to yet. -->
@@ -305,7 +341,7 @@
 
 </div>
 
-<script src="theme.js?v=7"></script>
-<script src="studio.js?v=7"></script>
+<script src="theme.js?v=8"></script>
+<script src="studio.js?v=8"></script>
 </body>
 </html>

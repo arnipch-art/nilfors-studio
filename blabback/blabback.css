@@ -1,0 +1,178 @@
+/* Blabback's own look, loaded after base.css. The palette is the app's: the
+   blue it is built around, the navy the icon's right half sits on, and the pale
+   blue of its left half.
+
+   Every token is prefixed. base.css owns --accent (the link colour), and a
+   plain --accent here would repaint every link on these pages. */
+
+:root {
+  --bb-blue: #2f6bff;
+  --bb-navy: #0a1f5c;
+  --bb-pale: #e6eeff;
+  --glow: rgba(47, 107, 255, 0.16);
+}
+
+:root[data-theme="light"] {
+  --glow: rgba(47, 107, 255, 0.12);
+}
+
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 56px 0 8px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: min(560px, 90vw);
+  height: 300px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, var(--glow), transparent 68%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero > * { position: relative; z-index: 1; }
+
+.hero h1 {
+  margin: 30px 0 14px;
+  font-size: clamp(40px, 8.5vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+
+.hero .sub {
+  margin: 0 auto;
+  max-width: 32ch;
+  color: var(--muted);
+  font-size: clamp(18px, 3.4vw, 22px);
+  line-height: 1.45;
+}
+
+.mark { display: block; margin: 0 auto; border-radius: 22px; }
+
+/* ---------- store ---------- */
+
+.store { text-align: center; padding: 28px 0 8px; }
+
+/* Unreleased, so this is a plain pill and not a link: there is no App Store
+   page to send anyone to yet. On release it becomes
+   <a class="badge live" href="https://apps.apple.com/app/id…">. */
+.badge {
+  display: inline-block;
+  padding: 13px 26px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.badge.live {
+  border-color: transparent;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 500;
+}
+.badge.live:hover { text-decoration: none; opacity: 0.88; }
+
+/* ---------- the three steps ---------- */
+
+/* The round, in order. The wave beside each step is the same shape the icon
+   uses; the arrow under it says which way it is being played. */
+.demo { margin: 56px auto 0; max-width: 420px; }
+
+.steps {
+  display: grid;
+  gap: 10px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.step .n {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bb-blue);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 650;
+}
+
+.step .what { flex: 1 1 auto; min-width: 0; }
+
+.step .what b {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.step .what span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.step .wave { flex: none; }
+
+.caption { margin-top: 14px; text-align: center; color: var(--muted); font-size: 13px; }
+
+/* ---------- rules ---------- */
+
+.rules { padding: 60px 0 8px; display: grid; gap: 16px; }
+
+@media (min-width: 760px) {
+  .rules { grid-template-columns: repeat(3, 1fr); }
+}
+
+.rule {
+  padding: 24px 22px 26px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.rule .icon { display: block; margin-bottom: 16px; }
+
+.rule h2 {
+  margin: 0 0 7px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.rule p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+
+/* ---------- notes ---------- */
+
+.notes { padding: 44px 0 8px; display: grid; gap: 12px; }
+
+.note {
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.note strong { color: var(--text); font-weight: 600; }

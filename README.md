@@ -17,6 +17,7 @@ isle/           the Isle project
 
 tumble/         same shape as isle/
 imposter/       same shape as isle/
+blabback/       same shape as isle/
 normerat/       same shape again, but written in Swedish (lang="sv") — the app
                 is about högskoleprovet, so its readers are Swedish. Its tile
                 and mark are the app's own icon as PNG rather than inline SVG:
@@ -70,8 +71,9 @@ the markup that depends on them.** Pages serves HTML and assets with the same
 visitor can get the new HTML against a ten-minute-old stylesheet. That is not a
 slow refresh — it is a broken page, because the markup and the CSS are written
 against each other. One find-and-replace across every HTML file (currently at
-`v=7` — replace both numbers with the current and the next):
+`v=8` — replace both numbers with the current and the next):
 
 ```bash
-sed -i '' 's/?v=7/?v=8/g' index.html isle/*.html tumble/*.html imposter/*.html normerat/*.html
+sed -i '' 's/?v=8/?v=9/g' index.html isle/*.html tumble/*.html imposter/*.html \
+  blabback/*.html normerat/*.html
 ```
