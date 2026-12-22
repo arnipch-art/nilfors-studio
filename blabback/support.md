@@ -6,7 +6,7 @@ a real page rather than a redirect to the store.
 
 ---
 
-Email **isleyourislandapp@outlook.com** — every message gets read.
+Email **blabback@outlook.com** — every message gets read.
 
 ---
 
@@ -60,27 +60,10 @@ of, and forgets it when the round is over. Nothing is saved between launches
 and nothing is uploaded, so there is nothing to delete. Full detail:
 [Privacy Policy](privacy.html)
 
-### How do I get rid of the ads?
-
-There is a one-time **No ads** purchase — not a subscription, and nothing in
-the game is locked without it. Everything is free either way.
-
-### I bought "No ads" and it is gone
-
-Open the **No ads** sheet and tap **Restore purchase**. That is what to do on a
-new phone or after reinstalling. Be signed in with the same Apple Account that
-bought it.
-
-### I want a refund
-
-Refunds are Apple's to give, not ours. Go to
-[reportaproblem.apple.com](https://reportaproblem.apple.com), sign in, and pick
-the purchase.
-
 ### What languages is it in?
 
 English, Swedish, Spanish, French and German — the whole app and all of the
-lines, around 250 in each.
+lines, over 230 in each.
 
 ### When is it out?
 

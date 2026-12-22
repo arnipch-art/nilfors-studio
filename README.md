@@ -27,13 +27,14 @@ normerat/       same shape again, but written in Swedish (lang="sv") — the app
 A project that is only a link off-site needs no folder at all — Filenova is a
 card on the index and nothing more.
 
-Every project uses **isleyourislandapp@outlook.com** except Imposter, which
-uses **imposteryourownwordsapp@outlook.com** — its own mailbox, and the address
-filed with Apple for that app. Both are Outlook mailboxes rather than addresses
-on this domain; the studio one is named after Isle for historical reasons and
-serves everything else all the same. The addresses on nilfors.studio that came
-before them are gone, so any store listing still pointing at one needs updating
-to match.
+Isle, Tumble, Normerat and the studio index use
+**isleyourislandapp@outlook.com**. The two newest apps have mailboxes of their
+own, each the address filed with Apple for that app:
+**imposteryourownwordsapp@outlook.com** and **blabback@outlook.com**. All are
+Outlook mailboxes rather than addresses on this domain; the studio one is named
+after Isle for historical reasons and serves the rest all the same. The
+addresses on nilfors.studio that came before them are gone, so any store
+listing still pointing at one needs updating to match.
 
 ## Adding a project
 
