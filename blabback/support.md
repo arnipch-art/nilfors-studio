@@ -79,7 +79,8 @@ the purchase.
 
 ### What languages is it in?
 
-English and Swedish — the whole app and all of the lines, around 250 in each.
+English, Swedish, Spanish, French and German — the whole app and all of the
+lines, around 250 in each.
 
 ### When is it out?
 

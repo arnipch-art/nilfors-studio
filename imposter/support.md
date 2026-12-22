@@ -70,10 +70,10 @@ how many there are — possibly none at all. Turn hints off so the imposter gets
 nothing. Switch on chaos rounds, where occasionally everyone gets a different
 word. Put a timer on the discussion.
 
-### Is it in Swedish?
+### What languages is it in?
 
-Yes. The whole app and every word in it exist in English and Swedish, and you
-can switch at any time.
+English, Swedish, Spanish, French and German — the whole app and every word in
+it, and you can switch at any time.
 
 ### Does Imposter need an internet connection?
 
