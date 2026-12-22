@@ -8,9 +8,8 @@ Last updated: 22 December 2026
 Blabback runs on your phone. There is no account, no sign-up, and no server of
 ours. Nothing you say, and nothing the camera sees, is uploaded by the app.
 
-Version 1.0 has no ads and nothing to buy, and the app makes no network
-requests of its own. If ads are ever added in an update, this page will be
-changed before that version ships.
+What does reach the internet is advertising through Google AdMob, and the
+optional "No ads" purchase through Apple. Both are described below.
 
 ---
 
@@ -53,19 +52,57 @@ no way to.
 - Whether you have used the slide hint, so you stop being told about it
 - How many rounds you have finished, and whether you have been asked to rate
   the app
+- Whether "No ads" has been bought
 
 That is the whole list, and it is read only by this app. Deleting Blabback
 deletes all of it.
 
 ---
 
+## Buying "No ads"
+
+"No ads" is a one-time purchase, not a subscription, and nothing in the game is
+locked without it. Apple handles the payment: we are told whether the purchase
+exists, never your payment details. **Restore purchase** sits on the same
+sheet, for a new phone or a reinstall.
+
+---
+
+## Advertising
+
+Blabback may show an occasional full-screen ad through **Google AdMob**. It
+appears only on the way to a new line — never while you are recording, never
+while you are listening, and never on an answer. At most one is shown after at
+least four rounds and seven minutes. Ads are muted, and their content is
+limited to Google's **PG** rating.
+
+Google is an independent company. To deliver and measure those ads, its SDK may
+collect device and usage information, including device identifiers, coarse
+location, advertising and interaction data, and diagnostics. It never gets your
+recordings or your films. Google's handling of this data is governed by
+Google's own policies, not ours:
+
+- <https://policies.google.com/privacy>
+- <https://policies.google.com/technologies/partner-sites>
+
+**No tracking prompt, and no advertising identifier.** Blabback never shows
+Apple's App Tracking Transparency prompt, so iOS gives Google no advertising
+identifier (IDFA) for this app.
+
+**Your choice, in the EU and EEA.** Where the rules require it, a Google consent
+form appears before the app requests its first ad and asks what you allow. You
+can change that answer at any time from **Ad privacy** on the "No ads" sheet.
+If you decline personalisation, the ads you are shown are non-personalised.
+
+---
+
 ## What Blabback does not do
 
-- No ads, no ad network, and nothing to buy
 - No accounts and no sign-in
 - No analytics or crash reporting of our own
 - No speech recognition, and no transcript of anything you say
-- No collection of your name, email, contacts, location or photos
+- No collection of your name, email, contacts or photos, and no request for
+  your location
 - No recording kept between launches, and no recording ever uploaded
 
 ---
@@ -82,7 +119,9 @@ from anyone, there is nothing for us to delete on request.
 
 Because Blabback holds no personal data on any server, there is nothing to
 request, export, correct or erase from us. Everything the app stores is on your
-device and under your control.
+device and under your control. For the data the ad network collects, Google's
+policies above set out the choices available to you, in addition to the consent
+form described under Advertising.
 
 ---
 

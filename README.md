@@ -48,9 +48,8 @@ these breaks a live store listing:
 <project>/support.html
 ```
 
-Blabback's pages describe version 1.0, which ships with no ads and no in-app
-purchase. The advertising and purchase sections were removed in `eb87eef`;
-restore them from its parent when a real AdMob unit reaches the app.
+Blabback's pages describe the first released version, which has ads (Google
+AdMob) and a one-time "No ads" purchase.
 
 Everything in this repository is served at nilfors.studio, this file and the
 `.md` sources included — `nilfors.studio/README.md` resolves. Nothing here is
