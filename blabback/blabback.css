@@ -61,9 +61,8 @@
 
 .store { text-align: center; padding: 28px 0 8px; }
 
-/* Unreleased, so this is a plain pill and not a link: there is no App Store
-   page to send anyone to yet. On release it becomes
-   <a class="badge live" href="https://apps.apple.com/app/id…">. */
+/* Was a plain "Coming soon" pill until release; the page now uses
+   .badge.live below. */
 .badge {
   display: inline-block;
   padding: 13px 26px;
